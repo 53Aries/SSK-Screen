@@ -1,0 +1,400 @@
+{
+ "mmu": {
+  "enabled": true,
+  "kalico": 0,
+  "num_gates": 4,
+  "is_homed": true,
+  "print_state": "initialized",
+  "unit": 0,
+  "tool": 0,
+  "gate": 0,
+  "active_filament": {
+   "filament_name": "",
+   "material": "",
+   "vendor": "",
+   "color": "",
+   "td": null,
+   "spool_id": -1,
+   "temperature": 200
+  },
+  "num_toolchanges": 0,
+  "last_tool": -1,
+  "next_tool": -1,
+  "slicer_purge": -1,
+  "toolchange_purge_volume": 0.0,
+  "toolchange_material_purge_volume": 0.0,
+  "purge_change_min_volume": 0.0,
+  "last_toolchange": "Unknown",
+  "operation": "",
+  "filament": "Unloaded",
+  "filament_position": 110.0,
+  "filament_position_live": 110.0,
+  "homing": null,
+  "config_changes": {
+   "mmu_parameters": {
+    "drying_data": {
+     "PLA": [
+      45,
+      300
+     ],
+     "PLA+": [
+      55,
+      300
+     ],
+     "PETG": [
+      60,
+      300
+     ],
+     "TPU": [
+      55,
+      300
+     ],
+     "ABS": [
+      70,
+      300
+     ],
+     "ABS+": [
+      75,
+      300
+     ],
+     "ASA": [
+      65,
+      300
+     ],
+     "NYLON": [
+      75,
+      600
+     ],
+     "PC": [
+      75,
+      600
+     ],
+     "PVA": [
+      75,
+      600
+     ],
+     "HIPS": [
+      75,
+      600
+     ]
+    }
+   },
+   "mmu_unit_parameters unit0": {
+    "gate_preload_endstop": "mmu_shared_exit"
+   }
+  },
+  "telemetry_mode": "off",
+  "filament_pos": 0,
+  "filament_direction": -1,
+  "pending_spool_id": -1,
+  "pending_spool_id_timeout": null,
+  "pending_nfc_tag": null,
+  "pending_td1": null,
+  "tool_extrusion_multipliers": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "tool_speed_multipliers": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "action": "Idle",
+  "sync_drive": false,
+  "sync_mode": 0,
+  "hotend_off_time": null,
+  "idle_timeout_time": null,
+  "reason_for_pause": "",
+  "pause_hint": "",
+  "spoolman_support": "push",
+  "bowden_progress": -1,
+  "print_start_detection": 1,
+  "encoder": null,
+  "espooler_active": "",
+  "runout": false,
+  "is_paused": false,
+  "is_locked": false,
+  "is_in_print": false,
+  "has_bypass": true,
+  "clog_detection": false,
+  "clog_detection_enabled": false,
+  "sync_feedback_state": "inactive",
+  "sync_feedback_enabled": 1,
+  "sync_feedback_bias_raw": -1.0,
+  "sync_feedback_bias_modelled": -1.0,
+  "sync_feedback_flow_rate": 100.0,
+  "sync_feedback_flow_rate_calibrated": 100.0,
+  "sync_feedback_rd_correction": 0.0,
+  "flowguard": {
+   "trigger": "",
+   "reason": "",
+   "level": 0.0,
+   "max_clog": 0.0,
+   "max_tangle": 0.0,
+   "active": false,
+   "enabled": true
+  },
+  "tangle_prevention": {
+   "enabled": true,
+   "active": false,
+   "boosted": false,
+   "threshold": 0.3,
+   "release": 0.2
+  },
+  "ttg_map": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "endless_spool_groups": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "endless_spool_enabled": 0,
+  "endless_spool": 0,
+  "gate_status": [
+   1,
+   1,
+   0,
+   0
+  ],
+  "gate_filament_name": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "gate_material": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "gate_vendor": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "gate_td": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "gate_td1_color": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "gate_color": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "gate_temperature": [
+   200,
+   200,
+   200,
+   200
+  ],
+  "gate_spool_id": [
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "gate_speed_override": [
+   100,
+   100,
+   100,
+   100
+  ],
+  "gate_spool_rfid": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "gate_remaining_weight": [
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "gate_initial_weight": [
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "gate_color_rgb": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "slicer_tool_map": {
+   "tools": {},
+   "referenced_tools": [],
+   "initial_tool": null,
+   "purge_volumes": [],
+   "total_toolchanges": null,
+   "skip_automap": false
+  },
+  "slicer_color_rgb": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "td1": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "extruder_name": "extruder",
+  "extruder_filament_remaining": 2.0,
+  "filament_cut_fragment": 0.0,
+  "filament_cut_fragment_position": null,
+  "filament_remaining_color": "",
+  "filament_remaining_material": "",
+  "filament_remaining_temp": 0,
+  "selector": {
+   "has_bypass": false
+  },
+  "sensors": {
+   "mmu_entry": true,
+   "mmu_shared_exit": false,
+   "filament_tension": true,
+   "extruder": false,
+   "mmu_pre_gate": true,
+   "mmu_gate": false
+  },
+  "espooler": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "drying_state": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "drying": [
+   null
+  ],
+  "nfc": [
+   {
+    "unit": "unit0",
+    "polling": false,
+    "shared": null,
+    "gates": {
+     "0": {
+      "enabled": true,
+      "active": true,
+      "alive": true,
+      "present": false,
+      "uid": null
+     },
+     "1": {
+      "enabled": true,
+      "active": true,
+      "alive": true,
+      "present": false,
+      "uid": null
+     },
+     "2": {
+      "enabled": true,
+      "active": true,
+      "alive": true,
+      "present": false,
+      "uid": null
+     },
+     "3": {
+      "enabled": true,
+      "active": true,
+      "alive": true,
+      "present": false,
+      "uid": null
+     }
+    }
+   }
+  ],
+  "fans": []
+ },
+ "mmu_machine": {
+  "happy_hare_version": "4.3.0",
+  "unit_0": {
+   "name": "unit0",
+   "display_name": "QIDI-0",
+   "vendor": "QIDI",
+   "version": "1.0",
+   "num_gates": 4,
+   "first_gate": 0,
+   "selector_type": "VirtualSelector",
+   "is_homed": true,
+   "variable_rotation_distances": false,
+   "variable_bowden_lengths": false,
+   "require_bowden_move": true,
+   "filament_always_gripped": true,
+   "has_bypass": false,
+   "can_crossload": true,
+   "multi_gear": true,
+   "filament_buffer": false,
+   "environment_sensor": "temperature_sensor unit0_Env",
+   "filament_heater": "heater_generic unit0_heater",
+   "nfc_readers": [
+    "unit0_nfc01",
+    "unit0_nfc01",
+    "unit0_nfc23",
+    "unit0_nfc23"
+   ]
+  },
+  "num_units": 1,
+  "num_gates": 4
+ }
+}

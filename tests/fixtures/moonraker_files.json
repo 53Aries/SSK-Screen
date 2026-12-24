@@ -1,0 +1,134 @@
+{
+ "meta": {
+  "jsonrpc": "2.0",
+  "result": {
+   "size": 2643,
+   "modified": 1798091054.7260902,
+   "uuid": "86a864f8-6ff1-42c3-a578-79a00e239127",
+   "file_processors": [],
+   "slicer": "OrcaSlicer",
+   "slicer_version": "2.1.1",
+   "gcode_start_byte": 57,
+   "gcode_end_byte": 2458,
+   "estimated_time": 4325,
+   "filament_type": "[\"PLA\",\"PETG\"]",
+   "filament_colors": [],
+   "extruder_colors": [],
+   "filament_temps": [],
+   "referenced_tools": [],
+   "filament_total": 4100.7,
+   "filament_weight_total": 12.23,
+   "filament_weights": [
+    10.14,
+    2.09
+   ],
+   "parsing_errors": [],
+   "print_start_time": null,
+   "job_id": null,
+   "filename": "Sub dir/clip.gcode"
+  },
+  "id": 7
+ },
+ "top": {
+  "jsonrpc": "2.0",
+  "result": {
+   "dirs": [
+    {
+     "modified": 1798091054.9768236,
+     "size": 40,
+     "permissions": "rw",
+     "dirname": ".thumbs"
+    },
+    {
+     "modified": 1798091054.9208236,
+     "size": 80,
+     "permissions": "rw",
+     "dirname": "Sub dir"
+    }
+   ],
+   "files": [
+    {
+     "modified": 1798091054.7260668,
+     "size": 2643,
+     "permissions": "rw",
+     "filename": "notes.txt"
+    },
+    {
+     "modified": 1798091054.7260418,
+     "size": 2643,
+     "permissions": "rw",
+     "filename": "say \"hi\".gcode"
+    },
+    {
+     "modified": 1798091054.7260127,
+     "size": 2643,
+     "permissions": "rw",
+     "filename": "Schl\u00fcssel gro\u00df.gcode"
+    },
+    {
+     "modified": 1798091054.7259684,
+     "size": 2643,
+     "permissions": "rw",
+     "filename": "Benchy.gcode"
+    }
+   ],
+   "disk_usage": {
+    "total": 8150978560,
+    "used": 4509696,
+    "free": 8146468864
+   },
+   "root_info": {
+    "name": "gcodes",
+    "permissions": "rw"
+   }
+  },
+  "id": 7
+ },
+ "sub": {
+  "jsonrpc": "2.0",
+  "result": {
+   "dirs": [
+    {
+     "modified": 1798091054.9208236,
+     "size": 40,
+     "permissions": "rw",
+     "dirname": ".thumbs"
+    }
+   ],
+   "files": [
+    {
+     "modified": 1798091054.7260902,
+     "size": 2643,
+     "permissions": "rw",
+     "filename": "clip.gcode"
+    }
+   ],
+   "disk_usage": {
+    "total": 8150978560,
+    "used": 4509696,
+    "free": 8146468864
+   },
+   "root_info": {
+    "name": "gcodes",
+    "permissions": "rw"
+   }
+  },
+  "id": 7
+ },
+ "gone": {
+  "jsonrpc": "2.0",
+  "error": {
+   "code": 400,
+   "message": "Directory does not exist (/tmp/tmpn6v0x72_/gcodes/nothing)"
+  },
+  "id": 7
+ },
+ "start": {
+  "jsonrpc": "2.0",
+  "error": {
+   "code": 503,
+   "message": "Klippy Host not connected"
+  },
+  "id": 7
+ }
+}

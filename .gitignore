@@ -1,0 +1,9 @@
+.reference/
+.venv/
+__pycache__/
+*.pyc
+data/
+tests/out/
+
+# Working notes, only on the PC this is developed on
+docs/STATUS.md

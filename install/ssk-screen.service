@@ -1,0 +1,29 @@
+[Unit]
+Description=SSK Screen, a touchscreen for Klipper
+After=network.target moonraker.service
+# The text login shares the console. Wait until it is really gone: as it goes, it hangs up everyone there.
+Conflicts=getty@tty1.service
+After=getty@tty1.service
+
+[Service]
+User=@USER@
+SupplementaryGroups=video input tty
+ExecStart=/usr/local/bin/ssk-screen -c @CONF@
+# Owning the console keeps text and the cursor from showing through
+StandardInput=tty
+StandardOutput=journal
+StandardError=journal
+TTYPath=/dev/tty1
+TTYReset=yes
+TTYVHangup=yes
+Restart=always
+RestartSec=3
+# Printing always comes first
+Nice=10
+MemoryMax=64M
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=read-only
+
+[Install]
+WantedBy=multi-user.target
