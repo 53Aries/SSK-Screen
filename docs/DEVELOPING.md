@@ -36,7 +36,7 @@ On this PC `tools/dev.sh` does it inside WSL, from a copy in `~/ksalt-test/tree`
 `tools/dev.sh` puts a copy, with `O` set to a folder outside it.
 
 `tools/check_all.sh` does that and runs everything below at once except the last two. `tools/shots_tools.sh` takes pictures with
-2 to 8 extruders, and `tools/sheet.py` puts pictures on one sheet.
+2 to 8 extruders, and `tools/sheet.py` puts pictures on one sheet. `tools/readme_shots.sh` makes the pictures in the README.
 
 | Command | Checks |
 |---|---|

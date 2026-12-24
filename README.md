@@ -4,6 +4,10 @@ Super Simple Klipper Screen: a small touchscreen program for Klipper printers wi
 It does the basics and stays out of the way of the print: one file of about 0.5 MB that draws straight to the
 screen. No X11, GTK, Python or browser runs on the printer.
 
+![The Printer page](docs/images/printer.png)
+
+More pictures [below](#pictures).
+
 | Page | What you can do |
 |---|---|
 | **Printer** | Pick a G-code file and print it. See and set the nozzle, bed, chamber and MMU heater temperatures. Set up Wi-Fi. During a print: progress, pause, resume, cancel. If the MMU pauses: what went wrong, how to fix it, unlock. |
@@ -55,6 +59,18 @@ slicer worked out. Files you upload while the list is open appear by themselves.
 The page also shows the printer's address, for opening Mainsail or Fluidd. It uses NetworkManager, which Raspberry Pi OS
 has since version 12 (Bookworm). Hidden networks, and networks that ask for a user name, need `nmtui` over SSH.
 
+## Pictures
+
+| During a print | Filament page with an 8-gate MMU |
+|:---:|:---:|
+| ![During a print](docs/images/printing.png) | ![Filament page with an 8-gate MMU](docs/images/filament.png) |
+| **The MMU paused: why, and how to fix it** | **Pick a file to print** |
+| ![The MMU paused: why, and how to fix it](docs/images/paused.png) | ![Pick a file to print](docs/images/files.png) |
+| **Move** | **Your own macro buttons** |
+| ![Move](docs/images/move.png) | ![Your own macro buttons](docs/images/macros.png) |
+| **Tools, with more than two extruders** | **Wi-Fi setup** |
+| ![Tools, with more than two extruders](docs/images/tools.png) | ![Wi-Fi setup](docs/images/wifi.png) |
+
 ## Try it on a PC
 
 Run `try-it.cmd`. It opens the screen in a window, plus a pretend printer you can type faults into
@@ -87,5 +103,8 @@ Settings are in `~/printer_data/config/ssk-screen.conf`, so you can edit them fr
 * **Wi-Fi stays turned off on a Raspberry Pi:** set the Wi-Fi country with `sudo raspi-config` (Localisation Options).
 * **Nothing on the screen but the service runs:** the screen may be another framebuffer, e.g. `framebuffer: /dev/fb1`.
 
-Building and testing: [docs/DEVELOPING.md](docs/DEVELOPING.md). Uses LVGL, cJSON and Tabler Icons (MIT) and the
-Barlow font (OFL).
+Building and testing: [docs/DEVELOPING.md](docs/DEVELOPING.md).
+
+## License
+
+[GPL-3.0](LICENSE). It includes LVGL, cJSON and Tabler Icons (MIT) and the Barlow font (OFL), which keep their own licenses.
